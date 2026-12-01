@@ -1,6 +1,6 @@
 # Fusión de Monstruos
 
-Juego idle de criaturas: incuba huevos, entrena en el gimnasio, fusiona monstruos (con versiones Terror y .exe), pelea en la arena automática, renace por ADN ancestral y vence al jefe del día.
+Juego idle de criaturas: incuba huevos, entrena en el gimnasio, fusiona monstruos (con versiones Terror y .exe y formas de hasta 8 cabezas y 8 brazos), pelea en la arena automática, colecciona cartas, renace por ADN ancestral y vence al jefe del día.
 
 **Jugar:** https://vangelium.github.io/fusion-de-monstruos-/
 
